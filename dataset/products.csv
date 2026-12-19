@@ -1,0 +1,16 @@
+product_id,product_name,category,price,stock
+1,Wireless Mouse,Electronics,599,150
+2,Bluetooth Headphones,Electronics,2499,80
+3,Smartphone,Electronics,18999,40
+4,Laptop Backpack,Accessories,1299,100
+5,Running Shoes,Footwear,2999,60
+6,Cotton T-Shirt,Clothing,499,200
+7,Denim Jeans,Clothing,1799,120
+8,Mixer Grinder,Home Appliances,3499,35
+9,Non-stick Cookware Set,Home Appliances,2199,50
+10,Office Chair,Furniture,6499,25
+11,Study Table,Furniture,4999,20
+12,Smartwatch,Electronics,3999,70
+13,Water Bottle,Accessories,349,300
+14,Notebook Pack,Stationery,250,500
+15,Yoga Mat,Sports,899,90

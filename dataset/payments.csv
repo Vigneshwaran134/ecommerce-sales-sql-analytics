@@ -1,0 +1,151 @@
+payment_id,order_id,payment_method,amount,payment_status
+1,1,Debit Card,6848.0,Success
+2,2,UPI,6499.0,Failed
+3,3,Cash on Delivery,5062.2,Success
+4,4,UPI,3867.35,Success
+5,5,Credit Card,7998.0,Success
+6,6,Cash on Delivery,2567.15,Success
+7,7,UPI,499.0,Success
+8,8,Credit Card,3508.35,Failed
+9,9,UPI,1745.0,Failed
+10,10,UPI,1709.05,Failed
+11,11,UPI,698.0,Success
+12,12,Credit Card,4217.1,Failed
+13,13,UPI,2598.0,Success
+14,14,Cash on Delivery,6498.15,Failed
+15,15,UPI,663.1,Success
+16,16,UPI,349.0,Success
+17,17,Cash on Delivery,6323.05,Failed
+18,18,Net Banking,3999.0,Success
+19,19,Debit Card,18999.0,Success
+20,20,Debit Card,8869.05,Success
+21,21,UPI,599.0,Success
+22,22,UPI,599.0,Success
+23,23,Net Banking,21993.0,Success
+24,24,Debit Card,1797.0,Failed
+25,25,UPI,1697.0,Success
+26,26,Debit Card,237.5,Success
+27,27,Credit Card,1613.1,Success
+28,28,UPI,7597.2,Failed
+29,29,UPI,2499.0,Success
+30,30,UPI,2199.0,Success
+31,31,Net Banking,8496.3,Success
+32,32,Credit Card,1149.05,Success
+33,33,Debit Card,2374.05,Success
+34,34,Credit Card,13745.1,Success
+35,35,UPI,599.0,Success
+36,36,UPI,1104.15,Success
+37,37,UPI,16870.25,Success
+38,38,UPI,11571.05,Success
+39,39,Credit Card,599.0,Success
+40,40,Debit Card,1673.0,Success
+41,41,Credit Card,3048.15,Failed
+42,42,UPI,10416.1,Success
+43,43,Cash on Delivery,237.5,Success
+44,44,Credit Card,500.0,Success
+45,45,UPI,3499.0,Success
+46,46,Credit Card,8821.0,Success
+47,47,UPI,8568.35,Success
+48,48,UPI,225.0,Success
+49,49,Credit Card,2549.15,Success
+50,50,Debit Card,2499.0,Success
+51,51,UPI,7497.0,Success
+52,52,Credit Card,331.55,Success
+53,53,Debit Card,2643.2,Success
+54,54,UPI,1619.1,Success
+55,55,Cash on Delivery,2183.1,Success
+56,56,UPI,8995.0,Success
+57,57,Credit Card,6198.1,Success
+58,58,Credit Card,799.0,Success
+59,59,Cash on Delivery,2599.25,Success
+60,60,Credit Card,3473.05,Success
+61,61,UPI,1707.15,Success
+62,62,Credit Card,250.0,Success
+63,63,Debit Card,1169.1,Success
+64,64,Cash on Delivery,7996.1,Success
+65,65,UPI,499.0,Failed
+66,66,UPI,3474.15,Success
+67,67,Debit Card,4113.15,Success
+68,68,UPI,698.0,Success
+69,69,Debit Card,13676.2,Success
+70,70,Debit Card,9847.05,Success
+71,71,Debit Card,8995.0,Success
+72,72,Debit Card,1867.1,Success
+73,73,UPI,212.5,Success
+74,74,UPI,18233.0,Failed
+75,75,Credit Card,1709.05,Success
+76,76,Net Banking,10846.0,Success
+77,77,UPI,3949.0,Success
+78,78,Debit Card,449.1,Success
+79,79,Credit Card,1619.1,Success
+80,80,Debit Card,948.1,Success
+81,81,Debit Card,4743.0,Failed
+82,82,Net Banking,2245.5,Success
+83,83,UPI,4249.15,Success
+84,84,Debit Card,499.0,Success
+85,85,Credit Card,7172.05,Success
+86,86,UPI,2499.0,Success
+87,87,UPI,3897.0,Success
+88,88,UPI,225.0,Success
+89,89,UPI,2499.0,Success
+90,90,Cash on Delivery,1198.0,Success
+91,91,Credit Card,2374.05,Success
+92,92,Cash on Delivery,331.55,Success
+93,93,Credit Card,539.1,Success
+94,94,UPI,1047.0,Success
+95,95,Debit Card,250.0,Success
+96,96,UPI,3599.1,Success
+97,97,UPI,1198.0,Success
+98,98,Debit Card,2199.0,Success
+99,99,Net Banking,9779.3,Success
+100,100,UPI,499.0,Success
+101,101,UPI,499.0,Success
+102,102,UPI,8495.0,Success
+103,103,Net Banking,698.0,Success
+104,104,Debit Card,7147.1,Success
+105,105,Net Banking,8248.0,Success
+106,106,UPI,3796.0,Success
+107,107,Cash on Delivery,1163.1,Success
+108,108,Credit Card,7344.0,Success
+109,109,Credit Card,4998.0,Success
+110,110,Cash on Delivery,2247.1,Success
+111,111,Credit Card,569.05,Success
+112,112,Net Banking,9173.05,Success
+113,113,Debit Card,474.05,Success
+114,114,UPI,6499.0,Success
+115,115,Debit Card,3598.0,Success
+116,116,Net Banking,349.0,Success
+117,117,Credit Card,4645.0,Success
+118,118,UPI,750.0,Success
+119,119,UPI,4098.1,Success
+120,120,Debit Card,564.1,Success
+121,121,UPI,499.0,Success
+122,122,Debit Card,2499.0,Success
+123,123,Credit Card,237.5,Success
+124,124,Debit Card,1962.1,Success
+125,125,UPI,3072.05,Success
+126,126,UPI,12171.15,Success
+127,127,Net Banking,2999.0,Success
+128,128,UPI,2999.0,Success
+129,129,Cash on Delivery,1957.15,Success
+130,130,UPI,814.1,Success
+131,131,Cash on Delivery,2499.0,Failed
+132,132,Cash on Delivery,4498.0,Success
+133,133,UPI,1799.0,Success
+134,134,Debit Card,499.0,Success
+135,135,UPI,6743.1,Success
+136,136,Net Banking,250.0,Success
+137,137,Debit Card,2370.25,Success
+138,138,Cash on Delivery,6597.0,Success
+139,139,UPI,663.1,Success
+140,140,Debit Card,5098.05,Success
+141,141,Debit Card,2249.1,Success
+142,142,UPI,1299.0,Success
+143,143,UPI,1427.2,Success
+144,144,Debit Card,3147.3,Success
+145,145,UPI,474.05,Success
+146,146,UPI,474.05,Pending
+147,147,Credit Card,1619.1,Pending
+148,148,Debit Card,314.1,Success
+149,149,Debit Card,5246.35,Failed
+150,150,Cash on Delivery,3899.1,Success
