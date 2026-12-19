@@ -126,6 +126,6 @@ MySQL 8.0 · MySQL Workbench · CSV · Git & GitHub
 
 ## Author
 
-**<Your Name>**
+**Vigneshwaran P**
 Data Analyst student | SQL, data analysis
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/vigneshwaran-p13/) · [GitHub](https://github.com/Vigneshwaran134)
